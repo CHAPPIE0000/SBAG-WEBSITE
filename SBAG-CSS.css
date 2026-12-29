@@ -1,0 +1,102 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+		html{scroll-behavior:smooth}
+		body{background:#bec9e8de;color:#1a2b1e;line-height:1.6}
+		header{background:#169015eb;
+			color:#fff;
+			padding:14px 18px;
+			display:flex;
+			justify-content:space-between;
+			align-items:center;
+			position:sticky;
+			top:0;
+			z-index:100}
+.logo{font-weight:900;font-size:24px}.logo span{color:#f2c94c}
+.hero{background:#215367;
+	color:#fff;
+	padding:40px 18px;
+	text-align:center}
+.hero h1{font-size:30px;line-height:1.2}.hero h1 span{color:#f2c94c}
+.btn{display:block;
+	width:100%;
+	max-width:320px;
+	margin:10px auto;
+	background:#3ec3dafa;
+	color:#0b3d2e;
+	padding:14px;
+	border-radius:50px;
+	font-weight:900;
+	text-decoration:none;
+	text-align:center;
+	border:none;
+	font-size:16px;
+	cursor:pointer}
+
+
+.btn-white{background:transparent;
+	color:#fff;
+	border:2px solid #fff}
+
+.section{padding:30px 18px;
+	max-width:900px;
+	margin:auto}
+.section h2{text-align:center;
+	color:#0b3d2e;
+	margin-bottom:10px}
+.card{background:#215367;
+	color:white;
+	padding:18px;
+	border-radius:14px;
+	margin-bottom:12px}
+.box{background:#215367;
+	color:white;
+	padding:20px;
+	border-radius:14px;
+	margin-bottom:16px}
+label{font-weight:bold;
+	display:block;
+	margin:12px 0 6px}
+input,select{width:100%;
+	padding:13px;
+	border:1px solid #ddd;
+	border-radius:10px;
+	font-size:16px}
+.result{background:#eaf7ef;
+	color:#215367;
+	padding:14px;
+	border-radius:10px;
+	margin-top:14px;
+	font-weight:bold;
+	text-align:center;
+	border:1px solid #bfe8cc}
+.join{background:#215367;
+	border-radius:18px;
+	color: #f2c94c;
+	text-align:center;
+	padding:26px 18px}
+.join input{max-width:400px;
+	margin:8px auto;
+	display:block}
+	
+.success{background:#fff;
+	color:#1a2b1e;
+	border-radius:14px;
+	padding:20px;
+	margin-top:16px;
+	text-align:left;
+	display:none}
+
+.success h3{color:#0b3d2e;
+	text-align:center}
+
+.success li{margin:8px 0 8px 18px}
+
+footer{	background:#169015eb;
+		color:#fff;
+		text-align:center;
+		padding:20px}
+
+/*.percentage-list {
+	background-color:#215367; 
+
+}
+*/

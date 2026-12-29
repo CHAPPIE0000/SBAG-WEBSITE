@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+
+
+<meta charset="UTF-8">
+	<!--
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+-->
+
+
+
+<title>SBAG - Save Together, Grow Together</title>
+
+<link rel="stylesheet" type="text/css" href="SBAG-CSS.css">
+
+<style>
+ 		
+</style>
+</head>
+
+
+
+<body>
+	<!--<header>
+	<div class="logo">SBAG<span>.</span>
+	</div>
+	-->
+
+	
+	<header>
+  <div style="display:flex;
+  	 align-items:center;
+  	 gap:10px;">
+
+    <img src="SBAG-IMAGES/sbag-logo.jpg" alt="SBAG logo" style="width:50px; height:50px; object-fit:cover; border-radius:50%;">
+
+    <div class="logo">
+    	SBAG<span>.</span>
+    </div>
+  </div>
+
+  <div style="font-size:13px">
+    Online Based... Uganda
+  </div>
+</header>
+	<!--
+	<div>
+		<img src="SBAG-IMAGES/sbag-logo.jpg" width="200px">
+	</div>
+	-->
+	<div style="font-size:13px">
+	Online Based... Uganda
+	</div>
+</header>
+
+<div class="hero">
+	<p>✦ YOUTHS SAVINGS GROUP ✦</p>
+	<h1>Save Together.<br><span>Grow Together.</span></h1>
+	<p style="margin:12px 0">SBAG is a youths savings group where members save small amounts regularly, access affordable loans, and build a better future — together.</p>
+	<a class="btn" href="#join">Join SBAG Today</a>
+	<a class="btn btn-white" href="#calculator">Try Calculator</a>
+</div>
+
+<div style="background:#169015eb;
+	color:#fff;
+	text-align:center;
+	padding:20px;
+	border-top:2px solid #f2c94c">
+	<b style="color:#f2c94c;font-size:22px">120+ Members</b><br>UGX 48M+ Saved • 350+ Loans Given</div>
+
+<div class="section">
+	<h2>About Us</h2>
+	<p style="text-align:center;color:#215367">
+	Besides money — we are a family that lifts each other.
+    </p>
+	<div class="card">
+		<span style= "text-align:center;color:#f2c94c;">
+			<h3>Who We Are</h3>
+		</span>
+		<p style="margin-top:8px;
+		color:white;
+		padding-right: 20px;
+		font-family:Arial;
+		">
+			<span style="padding-left:40px;">
+				SBAG was started by a team of  victory seeking individuals with an aim of leveraging each others capabilities.
+				<br>
+					If we save together, we can achieve what none of us can achieve alone.
+				</br>
+			</span>
+			</p>
+			<p style="color:#f2c94c;margin-top:8px
+			">	✅ 100% Transparent • ✅ No hidden 	charges • ✅ Loans in 24-48 hours
+		</p>
+	</div>
+</div>
+
+<div class="section" id="calculator">
+	<h2>Get to Know Your Savings Growth</h2>
+	<div class="box">
+		<span style="
+				text-align: center;
+				color:#f2c94c;
+		">
+			<h3>💰 Calculate Your Savings</h3>
+		</span>
+		<label>
+			Amount deposited per week? (UGX)
+		</label>
+		<input type="number" id="w1" placeholder="enter amount here">
+		<label>
+			Number of weeks?
+		</label>
+		<input type="number" id="w2" placeholder ="enter weeks number ">
+		<button class="btn" onclick="document.getElementById('r1').innerText='In '+document.getElementById('w2').value+' weeks, you will have saved: UGX '+(Number(document.getElementById('w1').value)*Number(document.getElementById('w2').value)).toLocaleString()">
+			<span style="color:#215367">Calculate My Savings
+			</span>
+		</button>
+		<div class="result" id="r1">
+			Your answer will appear here
+		</div>
+	</div>
+
+
+	<div class="box">
+			<h3>🤝 Loan Calculator</h3>
+			<label>
+				How much loan? (UGX)
+			</label>
+			<input type="number" id="l1" value="200000">
+			<label>Interest rate(__%)</label>
+			<select id="l2">
+					<option value="5">
+						5% - SBAG Member
+					</option>
+					<option value="10">
+						10% - Standard
+					</option>
+					<!--
+					<option value="20">
+						20% - Money Lender
+					</option>
+					-->
+			</select>
+			<button class="btn" onclick="document.getElementById('r2').innerText='You pay back: UGX '+(Number(document.getElementById('l1').value)+Number(document.getElementById('l1').value)*Number(document.getElementById('l2').value)/100).toLocaleString()+' | Interest: UGX '+(Number(document.getElementById('l1').value)*Number(document.getElementById('l2').value)/100).toLocaleString()">
+				Calculate My Loan
+			</button>
+			<div class="result" id="r2">
+				Your answer will appear here
+			</div>
+	</div>
+</div>
+
+<div class="section" id="join">
+	<div class="join">
+			<h2 style="color:#fff">
+				Join SBAG Today
+			</h2>
+			<p style="margin:10px 0">
+				Fill this and we will contact you soon.
+			</p>
+
+			<form id="joinForm">
+					<input id="n1" name="name" placeholder="Enter your Full name" required>
+					<input id="p1" name="phone" placeholder="Your Whatsapp phone number" required>
+
+					<button class="btn" type="submit" id="joinBtn">
+						Request To Join SBAG
+					</button>
+			</form>
+
+			<p id="joinMsg" style="color:#f2c94c;font-weight:bold;margin-top:12px">
+				
+			</p>
+
+			<div class="success" id="successCard">
+					<h3>🎉 You're In,
+					<span id="successName">
+						
+					</span>
+						!
+					</h3>
+					<p style="text-align:center;margin:8px 0">
+						SBAG have received your request. We will call you soon.
+					</p>
+					<ul>
+						<li><b>Next Meeting:</b>Shall be communicated soon in the SBAG WhatsApp group</li>
+						<li><b>Venue:</b> SBAG WHATSAPP GROUP</li>
+						<li><b>Deposit:</b> 10,000 UGX for first saving on (+256 _753778780)</li>
+						<li>Provide your email </li>
+						<li><b>Your Phone:</b> <span id="successPhone"></span></li>
+						<li><b>SBAG Email:</b>
+						snakebiteassociation1234@gmail.com</li>
+					</ul>
+					<p style="text-align:center;margin-top:10px">	
+						<a href="https://wa.me/256746086698?text=Hi SBAG, I just joined 	on the website." target="_blank" style="color:#0b3d2e;font-weight:900">
+							👉 Tap here to WhatsApp The SBAG Manager 
+						</a>
+					</p>
+			</div>
+
+	</div>
+</div>
+
+<footer>
+	<b>
+		SBAG — Save Together, Grow Together
+	</b>
+	<br>
+	<span style="font-size:13px;opacity:.8">
+		© 2026 SBAG Savings Group • snakebiteassociation1234@gmail.com
+	</span>
+</footer>
+
+
+
+<script>
+document.getElementById('joinForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var name = document.getElementById('n1').value.trim();
+  var phone = document.getElementById('p1').value.trim();
+  if(!name || !phone){ alert('Please fill name and phone'); return; }
+  var btn = document.getElementById('joinBtn');
+  btn.innerText = 'Sending... Please wait...this will take a while';
+  btn.disabled = true;
+  fetch('https://formsubmit.co/ajax/1489826f70c629e9b2c918708561bb5c', {
+    method: 'POST',
+    headers: {'Content-Type':'application/json','Accept':'application/json'},
+    body: JSON.stringify({name: name, phone: phone, _subject: 'NEW SBAG MEMBER - ' + name, message: 'New member joined SBAG website. Name: '+name+' Phone: '+phone})
+  }).then(function(res){
+    document.getElementById('successName').innerText = name;
+    document.getElementById('successPhone').innerText = phone;
+    document.getElementById('successCard').style.display = 'block';
+    document.getElementById('joinMsg').innerText = 'Request sent to SBAG! Check your email.';
+    btn.innerText = 'Request Sent ✅';
+    alert('Welcome to SBAG, ' + name + '! Your details have been sent your details to SBAG. You will receive a call soon! or you can tap that WhatsApp link to chat with our manager so as to be added in the SBAG WhatsApp group');
+    document.getElementById('successCard').scrollIntoView({behavior:'smooth'});
+  }).catch(function(){
+    document.getElementById('successName').innerText = name;
+    document.getElementById('successPhone').innerText = phone;
+    document.getElementById('successCard').style.display = 'block';
+    alert('Welcome to SBAG, ' + name + '!');
+    btn.innerText = 'Request Sent ✅';
+  });
+});
+</script>
+</body>
+</html>
